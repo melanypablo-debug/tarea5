@@ -1,0 +1,592 @@
+/* GENERAL */
+body {
+  background-color: #1b1b2f;
+  color: #f1f1f1;
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #162447;
+}
+
+.navbar-brand {
+  color: #ffd460 !important;
+}
+
+.nav-link {
+  color: #f1f1f1 !important;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #e43f5a !important;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  position: relative;
+  overflow: hidden;
+}
+
+/* OSCURECER EL CARRUSEL (clave 🔥) */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6); /* oscurece fondo */
+  z-index: 1;
+}
+
+/* CARRUSEL FONDO */
+.hero .carousel {
+  z-index: 0;
+}
+
+/* TEXTO ENCIMA */
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* IMÁGENES */
+.carousel img {
+  height: 100vh;
+  object-fit: cover;
+}
+
+.hero h1 {
+  color: #ffd460;
+}
+
+.hero p {
+  color: #f1f1f1;
+}
+
+/* BOTÓN */
+.btn-custom {
+  background-color: #e43f5a;
+  color: #fff;
+  border-radius: 20px;
+  padding: 8px 20px;
+  transition: 0.3s;
+}
+
+.btn-custom:hover {
+  background-color: #ffd460;
+  color: #1b1b2f;
+}
+
+/* SECCIÓN */
+.continentes {
+  margin: 60px 0;
+}
+
+/* CARD BASE */
+.continente-card {
+  background: #120e28;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.4s;
+  height: 100%;
+}
+
+/* IMAGEN */
+.continente-card img {
+  height: 220px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+/* TEXTO */
+.continente-card h5 {
+  color: #f2c382;
+  margin-bottom: 10px;
+}
+
+.continente-card p {
+  color: #ddd;
+  font-size: 14px;
+}
+
+/* HOVER 🔥 */
+.continente-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+}
+
+.continente-card:hover img {
+  transform: scale(1.1);
+}
+
+/* FOOTER */
+/* FOOTER BASE */
+.footer {
+  background: linear-gradient(135deg, #162447, #1b1b2f);
+  color: #f1f1f1;
+}
+
+/* LOGO */
+.footer-logo {
+  color: #ffd460;
+}
+
+/* TITULOS */
+.footer-title {
+  color: #ffd460;
+  margin-bottom: 15px;
+}
+
+/* TEXTO */
+.footer-text {
+  color: #f1f1f1;
+  opacity: 0.8;
+}
+
+/* LINKS */
+.footer-link {
+  display: inline-block;
+  color: #f1f1f1;
+  text-decoration: none;
+  margin-bottom: 8px;
+  transition: 0.3s;
+}
+
+.footer-link:hover {
+  color: #e43f5a;
+  transform: translateX(5px);
+}
+
+/* ICONOS */
+.social-icons a {
+  color: #f1f1f1;
+  font-size: 1.6rem;
+  margin-right: 15px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ffd460;
+  transform: scale(1.2) rotate(5deg);
+}
+
+/* LINEA */
+.footer-line {
+  border-color: rgba(255,255,255,0.2);
+}
+
+/* COPY */
+.footer-copy {
+  color: #f1f1f1;
+  opacity: 0.6;
+}
+/* IMÁGENES HISTORIA */
+section img {
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  transition: 0.4s;
+}
+
+section img:hover {
+  transform: scale(1.05);
+}
+/*ACORDEON*/
+.accordion-button {
+  background-color: #162447;
+  color: #f1f1f1;
+  border: none;
+  transition: 0.3s;
+}
+.accordion-button:hover {
+  background-color: #e43f5a;
+  color: #fff;
+}
+.accordion-body {
+  background-color: #1b1b2f;
+  color: #f1f1f1;
+}
+.accordion-button {
+  background-color: #162447;
+  color: white;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #e43f5a;
+  color: white;
+}
+
+.accordion-body {
+  background-color: #1b1b2f;
+  color: #f1f1f1;
+}
+section h1 {
+  color: #ffd460;
+}
+
+section p {
+  color: #f1f1f1;
+}
+.galeria-card img {
+  height: 250px;
+  object-fit: cover;
+}
+/* SECCIÓN GALERÍA */
+.galeria-section {
+  margin: 40px 0;
+}
+
+/* TÍTULO */
+.galeria-titulo {
+  color: #ffd460;
+  max-width: 900px;
+  margin: auto;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+/* ESPACIADO GENERAL */
+.row {
+  margin-top: 20px;
+}
+.subtitulo {
+  font-size: 1.2rem;
+  color: #f1f1f1;
+  font-weight: normal;
+}
+/* CONTENEDOR */
+.galeria-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+/* IMAGEN */
+.galeria-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* OVERLAY (capa oscura) */
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+
+  opacity: 0;
+  transition: 0.4s;
+}
+
+/* TEXTO */
+.overlay h5 {
+  color: #ffd460;
+  transform: translateY(20px);
+  transition: 0.4s;
+}
+
+.overlay p {
+  color: #fff;
+  font-size: 14px;
+  transform: translateY(20px);
+  transition: 0.4s;
+}
+
+/* HOVER 🔥 */
+.galeria-card:hover img {
+  transform: scale(1.1);
+}
+
+.galeria-card:hover .overlay {
+  opacity: 1;
+}
+
+.galeria-card:hover .overlay h5,
+.galeria-card:hover .overlay p {
+  transform: translateY(0);
+}
+/* ===== SECCIÓN PERSONAJES ===== */
+.personajes {
+  margin: 60px 0;
+}
+
+/* TÍTULO */
+.personajes h1 {
+  color: #f2c382;
+  font-weight: bold;
+}
+
+.personajes p {
+  color: #ddd;
+}
+
+/* ===== TARJETA ===== */
+.personaje-card {
+  background: #120e28;
+  border: none;
+  border-radius: 20px;
+  text-align: center;
+  padding: 30px 20px;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ===== IMAGEN CIRCULAR ===== */
+.personaje-card img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+
+  border: 4px solid #5349c2;
+  padding: 3px;
+  background: #120e28;
+
+  margin: 0 auto 15px;
+  display: block;
+
+  transition: 0.4s;
+}
+
+/* ===== NOMBRE ===== */
+.personaje-card .card-title {
+  color: #b48bf1;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* ===== DESCRIPCIÓN ===== */
+.personaje-card .card-text {
+  color: #ccc;
+  font-size: 14px;
+}
+
+/* ===== EFECTO HOVER 🔥 ===== */
+.personaje-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+}
+
+/* ZOOM IMAGEN */
+.personaje-card:hover img {
+  transform: scale(1.1);
+  border-color: #f2c382;
+}
+
+/* EFECTO BRILLO SUAVE */
+.personaje-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255,255,255,0.1), transparent);
+  transition: 0.6s;
+}
+
+.personaje-card:hover::before {
+  left: 100%;
+}
+/* FONDO GENERAL */
+.docu {
+  background: #0f0c29;
+  padding: 60px 0;
+}
+
+/* INTRO */
+.docu-intro h1 {
+  color: #f2c382;
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.docu-intro p {
+  color: #ccc;
+  margin-bottom: 50px;
+}
+
+/* BLOQUES */
+.docu-bloque {
+  display: flex;
+  align-items: center;
+  margin-bottom: 60px;
+  gap: 30px;
+  padding: 0 10%;
+}
+
+/* IMAGEN */
+.docu-bloque img {
+  width: 50%;
+  border-radius: 15px;
+  transition: 0.5s;
+}
+
+/* TEXTO */
+.docu-texto {
+  width: 50%;
+}
+
+.docu-texto h2 {
+  color: #b48bf1;
+  margin-bottom: 15px;
+}
+
+.docu-texto p {
+  color: #ddd;
+  line-height: 1.6;
+}
+
+/* INVERTIDO */
+.reverse {
+  flex-direction: row-reverse;
+}
+
+/* HOVER */
+.docu-bloque:hover img {
+  transform: scale(1.05);
+}
+
+/* FRASE FINAL */
+.docu-frase {
+  margin-top: 50px;
+}
+
+.docu-frase h3 {
+  color: #ee7755;
+  font-style: italic;
+}
+/* ===== SECCIÓN ===== */
+.contacto {
+  background: #0f0c29;
+  margin: 60px 0;
+}
+
+/* TÍTULO */
+.contacto h1 {
+  color: #f2c382;
+  font-weight: bold;
+}
+
+.contacto p {
+  color: #ccc;
+}
+
+/* ===== INFO ===== */
+.contacto-info {
+  background: #120e28;
+  padding: 30px;
+  border-radius: 15px;
+  height: 100%;
+}
+
+.contacto-info h4 {
+  color: #b48bf1;
+  margin-bottom: 20px;
+}
+
+.contacto-info p {
+  color: #ddd;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ICONOS INFO */
+.contacto-info i {
+  color: #ee7755;
+  font-size: 18px;
+}
+
+/* REDES */
+.social a {
+  color: white;
+  font-size: 22px;
+  margin-right: 15px;
+  transition: 0.3s;
+}
+
+.social a:hover {
+  color: #f2c382;
+  transform: scale(1.2);
+}
+
+/* ===== FORM ===== */
+.contacto-form {
+  background: #120e28;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+/* INPUT ICON */
+.input-icon {
+  position: relative;
+}
+
+/* ICONO */
+.input-icon i {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #b48bf1;
+  transition: 0.3s;
+}
+
+/* INPUTS */
+.input-icon input,
+.input-icon textarea {
+  width: 100%;
+  padding-left: 40px;
+  background: transparent;
+  border: 1px solid #5349c2;
+  color: white;
+}
+
+/* TEXTAREA AJUSTE */
+.input-icon.textarea i {
+  top: 15px;
+  transform: none;
+}
+
+/* FOCUS EFECTO 🔥 */
+.input-icon input:focus,
+.input-icon textarea:focus {
+  border-color: #f2c382;
+  box-shadow: none;
+}
+
+.input-icon input:focus ~ i,
+.input-icon textarea:focus ~ i {
+  color: #f2c382;
+}
+
+/* BOTÓN */
+.btn-enviar {
+  background: #5349c2;
+  color: white;
+  border-radius: 25px;
+  padding: 10px 25px;
+  transition: 0.3s;
+}
+
+.btn-enviar:hover {
+  background: #ee7755;
+  transform: scale(1.05);
+}
